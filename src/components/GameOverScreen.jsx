@@ -16,7 +16,7 @@ const GameOverScreen = ({ isVictory, score, level, onRestart }) => {
               />
             </div>
             <p className="victory-text">
-              Yavuz successfully completed his quest!
+              Successfully completed your quest!
             </p>
             <p className="victory-subtext">
               True love conquers all! 

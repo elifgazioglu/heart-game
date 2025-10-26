@@ -7,12 +7,12 @@ const StartScreen = ({ onStart }) => {
       <div className="start-content">
         <h1 className="game-title">
           <span className="title-line">💖 Love Quest 💖</span>
-          <span className="subtitle">Yavuz's Adventure</span>
+          <span className="subtitle">Your Adventure</span>
         </h1>
         
         <div className="story-text">
-          <p>Help Yavuz go on a magical adventure</p>
-          <p>to find his one true love!</p>
+          <p>Go on a magical adventure</p>
+          <p>to find your one true love!</p>
           <p className="heart-text">Collect hearts along the way ❤️</p>
         </div>
         

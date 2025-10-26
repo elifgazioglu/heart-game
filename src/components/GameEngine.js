@@ -230,7 +230,7 @@ class GameEngine {
       this.ctx.fillRect(platform.x, platform.y, platform.width, platform.height);
       
       // Add some texture
-      this.ctx.fillStyle = 'rgba(255, 255, 255, 0.2)';
+      this.ctx.fillStyle = 'rgba(255, 255, 255)';
       this.ctx.fillRect(platform.x, platform.y, platform.width, 5);
     });
     
